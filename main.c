@@ -18,6 +18,8 @@ printf("\n n1 e maior que n2? %d", n1>n2);
 
 printf("\n n1 e menor ou igual a n2? %d", n1<=n2);
 
+printf("\n Esse foi o teste onde 1 e igual a verdadeiro e 0 a falso");
+
 return 0;
 
 }
